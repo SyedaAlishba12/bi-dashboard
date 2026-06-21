@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/bi-dashboard/static/css/main.ceb7c07b.css",
+    "main.js": "/bi-dashboard/static/js/main.3cf98122.js",
+    "static/js/977.7e05e427.chunk.js": "/bi-dashboard/static/js/977.7e05e427.chunk.js",
+    "static/js/455.982c574d.chunk.js": "/bi-dashboard/static/js/455.982c574d.chunk.js",
+    "index.html": "/bi-dashboard/index.html",
+    "main.ceb7c07b.css.map": "/bi-dashboard/static/css/main.ceb7c07b.css.map",
+    "main.3cf98122.js.map": "/bi-dashboard/static/js/main.3cf98122.js.map",
+    "977.7e05e427.chunk.js.map": "/bi-dashboard/static/js/977.7e05e427.chunk.js.map",
+    "455.982c574d.chunk.js.map": "/bi-dashboard/static/js/455.982c574d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ceb7c07b.css",
+    "static/js/main.3cf98122.js"
+  ]
+}
